@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Jardín Digital — configuración de Quartz 5.
+# Hereda todo el preset por defecto y sólo cambia lo propio del sitio.
+# El valor de baseUrl va sin protocolo y sin barras: lleva el subpath de GitHub Pages.
+extends: default
+
+configuration:
+  pageTitle: Digital Garden
+  pageTitleSuffix: ""
+  locale: es-CL
+  baseUrl: jorgemendezfredes.github.io/digital-garden
+
+  ignorePatterns:
+    - .obsidian
+    - private
+    - templates
+
+  theme:
+    colors:
+      lightMode:
+        gray: "#b8b8b8"
+        tertiary: "#84a59d"
+      darkMode:
+        gray: "#646464"
+        tertiary: "#84a59d"
+
+plugins:
+  # Sin dominio propio: un CNAME con "jorgemendezfredes.github.io" rompería
+  # el sitio de proyecto en GitHub Pages.
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/JorgeMendezFredes/digital-garden

@@ -1,25 +1,14 @@
-# Sistema operativo
 .DS_Store
-Thumbs.db
-
-# Configuración local / IDE
+.gitignore
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
 .replit
 replit.nix
-tsconfig.tsbuildinfo
-
-# Obsidian
-.obsidian/
-
-# Carpetas privadas (no publicar)
-private/
-prof/
-
-# Node / Quartz cache
-node_modules/
-.quartz-cache/
-.cache/
-
-# Build output (se genera en cada deploy)
-public/
-
-
+.quartz/
+quartz/cli/tui/dist/
+.turbo/

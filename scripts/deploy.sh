@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REPO="/home/puser/Github/quartz-web"
+REPO="$HOME/Github/digital-garden"
 
 "$REPO/scripts/sync_content.sh"
 
