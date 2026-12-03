@@ -21,7 +21,7 @@ Python y acceso a PokÃ©API. [Preparar el laboratorio](preparar-laboratorio.md) Â
 ```python
 import json
 from pathlib import Path
-from pokedex import ROOT, ficha
+from pokedex_langchain.laboratorio import ROOT, ficha
 
 destino = ROOT / "datos" / "pikachu.json"
 destino.parent.mkdir(exist_ok=True)

@@ -24,7 +24,7 @@ Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); s
 
 ```python
 from langchain_core.messages import HumanMessage, SystemMessage
-from pokedex import chat, herramientas
+from pokedex_langchain.laboratorio import chat, herramientas
 
 tools = herramientas()
 modelo = chat().bind_tools(tools)

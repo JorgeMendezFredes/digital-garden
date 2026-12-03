@@ -23,7 +23,7 @@ Ese arrastre es la gracia y el costo: la tercera llamada ve el trabajo de las do
 ```python
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from pokedex import chat, documentos
+from pokedex_langchain.laboratorio import chat, documentos
 
 docs = documentos()[:3]
 modelo = chat()

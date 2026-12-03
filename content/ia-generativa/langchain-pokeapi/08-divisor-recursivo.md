@@ -22,7 +22,7 @@ El experimento tiene una trampa que vale la pena ver. Vamos a pasarle la cadena 
 import json
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from pokedex import evolucion
+from pokedex_langchain.laboratorio import evolucion
 
 # Texto legible: una rama por línea, con su condición.
 ramas = evolucion("eevee")["ramas"]

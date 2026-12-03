@@ -21,7 +21,7 @@ Instalación base. Para usar embeddings de un proveedor, configura su clave en e
 `as_retriever` envuelve el almacén. `k` viaja en `search_kwargs` porque es una opción de la búsqueda, no de la interfaz. El método es `invoke`, igual que en un prompt o en un modelo: un retriever también es un `Runnable`, y por eso se puede encadenar con `|`.
 
 ```python
-from pokedex import almacen
+from pokedex_langchain.laboratorio import almacen
 
 retriever = almacen().as_retriever(search_kwargs={"k": 2})
 docs = retriever.invoke("el Pokémon con un bulbo en el lomo")

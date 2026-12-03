@@ -32,7 +32,7 @@ from langchain_core.messages import (
     AIMessage, HumanMessage, SystemMessage, trim_messages,
 )
 from langchain_core.messages.utils import count_tokens_approximately
-from pokedex import chat
+from pokedex_langchain.laboratorio import chat
 
 historial = [
     HumanMessage(content="Mi Pokémon favorito es Eevee. Recuérdalo."),

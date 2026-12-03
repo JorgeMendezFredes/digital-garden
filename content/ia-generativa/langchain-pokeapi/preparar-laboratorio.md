@@ -5,7 +5,7 @@ description: Cómo ejecutar los notebooks de LangChain con PokéAPI.
 
 [Volver al índice](index.md)
 
-Abre el [repositorio del laboratorio en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain) para consultar el código y los notebooks. Para ejecutarlos en tu equipo, clona el repositorio o [descárgalo como ZIP](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/archive/refs/heads/main.zip). Los notebooks, `pokedex.py` y sus dependencias están en `aprendizaje/laboratorio/`.
+Abre el [repositorio del laboratorio en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain) para consultar el código y los notebooks. Para ejecutarlos en tu equipo, clona el repositorio o [descárgalo como ZIP](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/archive/refs/heads/main.zip). Los notebooks están en `aprendizaje/laboratorio/`. Sus funciones compartidas están en `src/pokedex_langchain/laboratorio.py`.
 
 ## Abrir en VS Code
 
@@ -14,10 +14,10 @@ Usa Python 3.11 o superior (probado en 3.14) y las extensiones Python y Jupyter.
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r aprendizaje/laboratorio/requirements.txt
+python -m pip install -e . -r aprendizaje/laboratorio/requirements.txt
 ```
 
-En PowerShell la activación es `.\.venv\Scripts\Activate.ps1`. En VS Code, selecciona el kernel de `.venv` y ejecuta el notebook de arriba abajo. También puedes usar JupyterLab en el mismo entorno si lo tienes instalado.
+En PowerShell la activación es `.\.venv\Scripts\Activate.ps1`. El comando instala el paquete `pokedex_langchain` en `.venv`. En VS Code, selecciona ese mismo kernel y ejecuta el notebook de arriba abajo. También puedes usar JupyterLab en el mismo entorno si lo tienes instalado.
 
 ## Credenciales y conexiones
 
@@ -34,7 +34,7 @@ El laboratorio selecciona el proveedor a partir de la clave y pasa a LangChain s
 Con el `.env` sin claves, puedes usar el **modo demo** con respuestas y vectores simulados. Los datos de PokéAPI se siguen consultando por HTTPS. Guarda tus credenciales en ese archivo local y reinicia el kernel si lo editas. Para comprobar el proveedor activo, ejecuta esta celda en cualquier notebook del laboratorio.
 
 ```python
-from pokedex import modo
+from pokedex_langchain.laboratorio import modo
 modo()      # 'deepseek', 'openai', 'openrouter' o 'demo'
 ```
 

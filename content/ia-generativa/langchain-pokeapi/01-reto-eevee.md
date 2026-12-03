@@ -19,7 +19,7 @@ Python y acceso a PokéAPI. [Preparar el laboratorio](preparar-laboratorio.md) �
 La API tampoco guarda las evoluciones dentro del Pokémon. El endpoint del Pokémon enlaza a su especie, y la especie enlaza a una cadena evolutiva con forma de árbol. Por eso el laboratorio hace dos consultas antes de imprimir algo: una a la especie y otra a la cadena.
 
 ```python
-from pokedex import evolucion
+from pokedex_langchain.laboratorio import evolucion
 
 arbol = evolucion("eevee")
 directas = [rama["destino"] for rama in arbol["ramas"] if rama["origen"] == "eevee"]

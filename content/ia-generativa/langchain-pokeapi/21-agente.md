@@ -23,7 +23,7 @@ El `checkpointer` guarda el estado por hilo. Con el mismo `thread_id` en las dos
 ```python
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
-from pokedex import chat, herramientas
+from pokedex_langchain.laboratorio import chat, herramientas
 
 agente = create_agent(
     model=chat(), tools=herramientas(), checkpointer=InMemorySaver(),

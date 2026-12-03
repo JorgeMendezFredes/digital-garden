@@ -25,7 +25,7 @@ import shutil
 from langchain_core.prompts import PromptTemplate
 from langchain_core.runnables import RunnableLambda
 
-from pokedex import ficha, modelo_local_simulado
+from pokedex_langchain.laboratorio import ficha, modelo_local_simulado
 
 ram_gb = shutil.os.sysconf("SC_PAGE_SIZE") * shutil.os.sysconf("SC_PHYS_PAGES") / 1024**3
 hay_transformers = importlib.util.find_spec("transformers") is not None

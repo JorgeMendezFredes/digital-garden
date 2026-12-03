@@ -26,7 +26,7 @@ Si tuvieras que mandarle a alguien *una* parte de esta ficha:
 
 ```python
 from langchain_text_splitters import CharacterTextSplitter
-from pokedex import documentos
+from pokedex_langchain.laboratorio import documentos
 
 lineas = [doc.page_content for doc in documentos()]
 texto = "\n".join(lineas)

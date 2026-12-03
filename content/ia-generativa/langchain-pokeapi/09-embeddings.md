@@ -18,13 +18,13 @@ Instalación base. Para usar embeddings de un proveedor, configura su clave en e
 
 La regla que no se puede romper: **la consulta y los documentos se vectorizan con el mismo modelo**. Cada modelo define sus propios ejes, así que mezclar dos produce números que no se pueden comparar.
 
-Un detalle del corpus que conviene saber: en `pokedex.py` cada Pokémon trae una **descripción escrita para el laboratorio** («Ratón amarillo que almacena y descarga electricidad»). Solo el bloque `Datos de la ficha:` viene de PokéAPI. Están separadas a propósito: así la búsqueda por pistas funciona sin depender de los textos de la API, que son más largos y hablan de videojuegos.
+Un detalle del corpus que conviene saber: en `src/pokedex_langchain/laboratorio.py` cada Pokémon trae una **descripción escrita para el laboratorio** («Ratón amarillo que almacena y descarga electricidad»). Solo el bloque `Datos de la ficha:` viene de PokéAPI. Están separadas a propósito: así la búsqueda por pistas funciona sin depender de los textos de la API, que son más largos y hablan de videojuegos.
 
 El coseno mide el ángulo entre dos vectores: 1 es la misma dirección, 0 es nada en común. Es una medida de parecido, no una probabilidad de acertar.
 
 ```python
 import math
-from pokedex import documentos, embeddings
+from pokedex_langchain.laboratorio import documentos, embeddings
 
 def coseno(a, b):
     return sum(x * y for x, y in zip(a, b, strict=True)) / (math.hypot(*a) * math.hypot(*b))

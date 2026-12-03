@@ -26,7 +26,7 @@ Fíjate en el detalle que hace válido el experimento: el system prompt es idén
 
 ```python
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
-from pokedex import chat, evolucion
+from pokedex_langchain.laboratorio import chat, evolucion
 
 arbol = evolucion("eevee")
 ramas = sorted(r["destino"] for r in arbol["ramas"] if r["origen"] == "eevee")

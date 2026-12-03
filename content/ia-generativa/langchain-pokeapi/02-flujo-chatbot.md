@@ -19,7 +19,7 @@ Instalación base. La clave para el modelo de chat se configura en el `.env` de 
 El JSON de PokéAPI trae sprites, sonidos, versiones de juego y estadísticas. Para esta pregunta, casi todo eso es ruido. El laboratorio reduce la ficha a cuatro campos y conserva la URL de origen.
 
 ```python
-from pokedex import ficha
+from pokedex_langchain.laboratorio import ficha
 
 datos = ficha("bulbasaur")
 print(datos["tipos"])
@@ -36,7 +36,7 @@ El `|` encadena las tres piezas. `StrOutputParser` saca el texto del objeto que 
 ```python
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from pokedex import chat
+from pokedex_langchain.laboratorio import chat
 
 prompt = ChatPromptTemplate.from_messages([
     ("system", "Responde en español usando solo estos tipos: {tipos}."),

@@ -22,7 +22,7 @@ El JSON se escribe con `json.dumps`, sin indentación, porque acá importa el co
 import json
 from html import escape
 from reportlab.pdfgen import canvas
-from pokedex import ROOT, ficha
+from pokedex_langchain.laboratorio import ROOT, ficha
 
 carpeta = ROOT / "datos" / "formatos"
 carpeta.mkdir(parents=True, exist_ok=True)

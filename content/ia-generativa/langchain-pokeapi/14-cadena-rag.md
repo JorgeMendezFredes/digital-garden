@@ -27,7 +27,7 @@ El retriever **no** está dentro de la cadena. Lo llamamos una vez, unimos los f
 ```python
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from pokedex import almacen, chat
+from pokedex_langchain.laboratorio import almacen, chat
 
 retriever = almacen().as_retriever(search_kwargs={"k": 2})
 prompt = ChatPromptTemplate.from_messages([

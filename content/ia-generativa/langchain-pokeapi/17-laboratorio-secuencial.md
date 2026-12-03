@@ -24,7 +24,7 @@ Por eso el primer prompt lleva `json.dumps(datos)`: mete la ficha completa —no
 import json
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from pokedex import ficha, chat
+from pokedex_langchain.laboratorio import ficha, chat
 
 datos = ficha("eevee")
 modelo = chat()

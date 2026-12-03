@@ -22,7 +22,7 @@ Instalación base. Para usar embeddings de un proveedor, configura su clave en e
 
 ```python
 from langchain_core.vectorstores import InMemoryVectorStore
-from pokedex import documentos, embeddings
+from pokedex_langchain.laboratorio import documentos, embeddings
 
 store = InMemoryVectorStore(embeddings())
 store.add_documents(documentos())

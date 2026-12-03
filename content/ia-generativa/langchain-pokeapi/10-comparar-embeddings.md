@@ -23,7 +23,7 @@ import os
 
 from langchain_core.vectorstores import InMemoryVectorStore
 
-from pokedex import EmbeddingsDemo, documentos, modo
+from pokedex_langchain.laboratorio import EmbeddingsDemo, documentos, modo
 
 docs = documentos()
 pista = "roedor eléctrico parecido a Pikachu"

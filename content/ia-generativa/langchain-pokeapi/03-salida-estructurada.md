@@ -37,7 +37,7 @@ La comprobación final es la parte que importa: no confía en que el modelo copi
 
 ```python
 import json
-from pokedex import chat, ficha
+from pokedex_langchain.laboratorio import chat, ficha
 
 origen = ficha("pikachu")
 tarjeta = chat().with_structured_output(Tarjeta).invoke(

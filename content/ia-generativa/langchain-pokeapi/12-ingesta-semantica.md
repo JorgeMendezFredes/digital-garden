@@ -21,7 +21,7 @@ Guardamos la ficha de Bulbasaur como texto y una línea de Squirtle como PDF. So
 ```python
 import json
 from reportlab.pdfgen import canvas
-from pokedex import ROOT, ficha
+from pokedex_langchain.laboratorio import ROOT, ficha
 
 carpeta = ROOT / "datos" / "ingesta"
 carpeta.mkdir(parents=True, exist_ok=True)
@@ -41,7 +41,7 @@ El loader devuelve `Document` con `metadata["source"]` apuntando al archivo loca
 ```python
 from langchain_community.document_loaders import PyPDFLoader, TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from pokedex import almacen
+from pokedex_langchain.laboratorio import almacen
 
 grupo_txt = TextLoader(str(archivo_txt), encoding="utf-8").load()
 grupo_pdf = PyPDFLoader(str(archivo_pdf)).load()

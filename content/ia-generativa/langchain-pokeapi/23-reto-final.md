@@ -20,7 +20,7 @@ Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); s
 
 ```python
 from langchain.agents import create_agent
-from pokedex import chat, evolucion, herramientas
+from pokedex_langchain.laboratorio import chat, evolucion, herramientas
 
 agente = create_agent(
     model=chat(), tools=herramientas(),

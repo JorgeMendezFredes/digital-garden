@@ -22,7 +22,7 @@ Los tipos se aplanan con `", ".join(...)` porque una celda de CSV es texto. Una 
 
 ```python
 import csv
-from pokedex import ROOT, NAMES, ficha
+from pokedex_langchain.laboratorio import ROOT, NAMES, ficha
 
 ruta = ROOT / "datos" / "pokemon.csv"
 ruta.parent.mkdir(exist_ok=True)

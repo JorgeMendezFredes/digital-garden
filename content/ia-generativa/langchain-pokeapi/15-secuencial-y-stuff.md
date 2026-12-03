@@ -23,7 +23,7 @@ Guardar el resultado en `nombre` antes de usarlo no es un detalle: te deja ver q
 ```python
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from pokedex import chat, ficha
+from pokedex_langchain.laboratorio import chat, ficha
 
 modelo = chat()
 titulo = PromptTemplate.from_template("Inventa un título para una misión sobre {tema}.")
