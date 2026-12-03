@@ -19,6 +19,7 @@ La idea es mantener un mapa vivo y actualizado de lo que voy explorando.
 
 ## 📓 Infraestructura y frameworks
 - [[ia-generativa/notebook-llm]] – cuadernos interactivos y entornos de experimentación.  
+- [[ia-generativa/langchain-pokeapi/index]] – tutorial «LangChain con PokéAPI»: 23 capítulos para armar una Pokédex conversacional, con notebooks y laboratorio descargable.
 
 ---
 
