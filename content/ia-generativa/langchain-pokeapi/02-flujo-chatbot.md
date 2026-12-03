@@ -12,7 +12,7 @@ Preguntas «¿de qué tipo es Bulbasaur?» y un modelo sin contexto acierta: ese
 
 La diferencia no está en el modelo. Está en lo que le pusiste delante.
 
-Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/02-flujo-chatbot.ipynb)
+Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/02-flujo-chatbot.ipynb)
 
 ## Elegir qué parte de la ficha ve el modelo
 

@@ -14,7 +14,7 @@ Veintidós capítulos después, la pregunta vuelve. Ahora la hace un agente que 
 
 Conviene decirlo claro: este cuaderno no repasa todo lo que hizo la serie. Hace una sola cosa, y la hace completa: repite la pregunta inicial por el camino nuevo y la contrasta con la PokéAPI.
 
-Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/23-reto-final.ipynb)
+Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/23-reto-final.ipynb)
 
 ## Preguntar y contrastar
 

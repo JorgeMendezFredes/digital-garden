@@ -12,7 +12,7 @@ Una sinopsis no es un resumen. Un resumen comprime datos; una sinopsis inventa u
 
 El laboratorio lo separa en dos pasos. Primero, una sinopsis de 30 a 50 palabras sobre un tema, con la ficha de Eevee como material. Después, una escena breve construida a partir de esa sinopsis. La pregunta del capítulo: ¿qué información cruza del paso uno al dos?
 
-Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/17-laboratorio-secuencial.ipynb)
+Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/17-laboratorio-secuencial.ipynb)
 
 ## Lo que viaja entre pasos
 

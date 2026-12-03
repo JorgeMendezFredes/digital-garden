@@ -12,7 +12,7 @@ Seis fichas, seis archivos. Con mil Pokémon serían mil. Y comparar dos obliga 
 
 El CSV arregla las dos cosas: un archivo, una fila por Pokémon. También trae una ventaja que no se ve a simple vista: el grano. Cada fila es exactamente una ficha, así que el fragmento que recupere el buscador más adelante va a hablar de un Pokémon, no de media tabla.
 
-Python y acceso a PokéAPI. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/05-csv.ipynb)
+Python y acceso a PokéAPI. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/05-csv.ipynb)
 
 ## Escribir una fila por Pokémon
 

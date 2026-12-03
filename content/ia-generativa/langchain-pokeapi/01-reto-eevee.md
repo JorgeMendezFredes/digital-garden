@@ -12,7 +12,7 @@ Le preguntas a un chatbot de Pokémon cuál es la evolución nocturna de Eevee. 
 
 Esta serie construye una Pokédex que conversa en español con una regla: cada dato sale de PokéAPI y se puede contrastar. Y parte por el caso que rompe la idea de la respuesta única: Eevee no evoluciona a una forma, evoluciona a ocho.
 
-Python y acceso a PokéAPI. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/01-reto-eevee.ipynb)
+Python y acceso a PokéAPI. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/01-reto-eevee.ipynb)
 
 ## Ocho ramas, no una
 

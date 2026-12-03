@@ -14,7 +14,7 @@ Una aclaración para quien venga del capítulo anterior: aquí volvemos al corpu
 
 El retriever es esa persona. Hasta ahora llamábamos al almacén directamente, y eso está bien mientras haya un solo almacén. Cuando el proyecto tiene tres —fichas, PDFs, una base de datos— la cadena no puede depender de las particularidades de cada uno. Necesita una interfaz común.
 
-Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/13-retriever.ipynb)
+Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/13-retriever.ipynb)
 
 ## Recuperar contexto
 

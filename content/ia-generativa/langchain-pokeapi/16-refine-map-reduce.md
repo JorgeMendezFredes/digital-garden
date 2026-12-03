@@ -12,7 +12,7 @@ En el capítulo 15 juntamos dos fichas en un prompt y la comparación salió en 
 
 Ahí aparecen dos estrategias para el mismo trabajo. **Refine** mantiene un borrador y lo actualiza ficha por ficha. **Map Reduce** resume cada ficha por su cuenta y después combina los resúmenes. Las dos sirven. Fallan distinto.
 
-Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/16-refine-map-reduce.ipynb)
+Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/16-refine-map-reduce.ipynb)
 
 ## Un borrador que se actualiza
 

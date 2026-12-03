@@ -12,7 +12,7 @@ La misma frase —«squirtle: water»— guardada en cuatro archivos. Al abrirlo
 
 Esa diferencia decide cuánto puede entender el modelo. Por eso el capítulo fabrica las cuatro versiones desde la misma ficha: mismo contenido, distinto envase, para que la comparación sea justa.
 
-Python y acceso a PokéAPI. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/06-formatos.ipynb)
+Python y acceso a PokéAPI. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/06-formatos.ipynb)
 
 ## Cuatro envases
 

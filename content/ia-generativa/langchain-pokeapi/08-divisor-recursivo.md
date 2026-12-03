@@ -12,7 +12,7 @@ En el capítulo anterior cortamos por líneas y funcionó. Pero una línea puede
 
 Piensa en cómo cortarías una carta. Primero por párrafos. Si un párrafo es muy largo, por oraciones. Si una oración no cabe, por palabras. Nunca por letras, salvo que no quede otra. Eso es exactamente lo que hace `RecursiveCharacterTextSplitter`.
 
-Instalación base. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/08-divisor-recursivo.ipynb)
+Instalación base. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/08-divisor-recursivo.ipynb)
 
 ## Primero, texto legible
 

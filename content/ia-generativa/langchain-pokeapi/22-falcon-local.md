@@ -12,7 +12,7 @@ Todos los capítulos anteriores mandaron el texto a un servicio en la nube. Este
 
 La respuesta es la mejor noticia de toda la serie: casi nada. La cadena `prompt | modelo` no sabe ni le importa de dónde viene el texto. Eso es lo que hace útil a LangChain: el proveedor es una pieza intercambiable, no la arquitectura.
 
-Instalación local opcional y conexión para los pesos. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/22-falcon-local.ipynb)
+Instalación local opcional y conexión para los pesos. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/22-falcon-local.ipynb)
 
 ## El patrón: un modelo es una función
 

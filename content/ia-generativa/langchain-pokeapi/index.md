@@ -8,9 +8,11 @@ tags:
 
 Una Pokédex normal encuentra el nombre exacto. La nuestra terminará respondiendo pistas, recordando a qué Pokémon nos referimos y consultando sus propias fuentes. El primer reto: **¿cuáles son las evoluciones directas de Eevee?**
 
-Lee la serie desde el navegador. Cada artículo intercalará explicación, Python y el resultado que puedes esperar. Para ejecutar los ejemplos, consulta [Preparar el laboratorio](preparar-laboratorio.md) o [abre el repositorio del laboratorio en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain).
+Lee la serie desde el navegador. Cada artículo intercalará explicación, Python y el resultado que puedes esperar. El código y los notebooks están en el [repositorio del laboratorio en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain).
 
 > **Se puede leer sin instalar nada, y ejecutar sin pagar nada.** Cada capítulo muestra la salida real del notebook. Y si abres los ejemplos, el laboratorio carga el proveedor configurado en el `.env` de la raíz: sin clave funciona en **modo demo**, con respuestas y vectores simulados que dejan ver el mecanismo completo sin costo. Los datos de PokéAPI son reales en los dos modos.
+
+- [00. Preparar el laboratorio](00-preparar-laboratorio.md) — Instalar las dependencias y configurar el entorno.
 
 ## 1. Encender la Pokédex · Prompts, modelos y documentos
 

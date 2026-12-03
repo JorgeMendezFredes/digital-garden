@@ -12,7 +12,7 @@ Dos fichas y una comparación. En el capítulo anterior escribiste el bucle a ma
 
 Ahora la pregunta es «¿y qué habilidades tiene el primero?». Nadie dice Pikachu. El agente tiene que acordarse de que el primero era Pikachu, y de paso recordar que ya lo consultó.
 
-Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/21-agente.ipynb)
+Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/21-agente.ipynb)
 
 ## Lo que se deja de escribir
 

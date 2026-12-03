@@ -12,7 +12,7 @@ Tienes la imagen en la cabeza: un ratón amarillo que da calambre. No tienes el 
 
 Ese es el problema que resuelven los embeddings: pasar de buscar letras a buscar **significado**. Un embedding es una lista de números que representa un texto. Textos que hablan de lo mismo quedan con números parecidos, aunque no compartan ni una palabra.
 
-Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, el laboratorio usa una bolsa de palabras y lo avisa. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/09-embeddings.ipynb)
+Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, el laboratorio usa una bolsa de palabras y lo avisa. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/09-embeddings.ipynb)
 
 ## Vectorizar la pista y las fichas
 

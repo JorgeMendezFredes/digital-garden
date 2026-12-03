@@ -12,7 +12,7 @@ Cada capítulo hasta ahora consultó PokéAPI en vivo. Para aprender está bien.
 
 Guardar la ficha convierte una consulta en un archivo. Resuelve tres cosas de una vez: deja de depender de la red, fija la versión de los datos que usaste y te permite abrir el archivo para revisar qué llegó.
 
-Python y acceso a PokéAPI. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/04-ingesta.ipynb)
+Python y acceso a PokéAPI. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/04-ingesta.ipynb)
 
 ## De la respuesta HTTP al archivo
 

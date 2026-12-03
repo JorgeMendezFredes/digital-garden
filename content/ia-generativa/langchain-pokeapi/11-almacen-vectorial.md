@@ -14,7 +14,7 @@ Un almacén vectorial resuelve exactamente eso. Guarda tres cosas juntas: el vec
 
 Sin él tendrías que mantener tú la lista de vectores, el cálculo del coseno, el ordenamiento y la procedencia de cada resultado. Es la clase de código que funciona en el notebook y falla en producción.
 
-Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/11-almacen-vectorial.ipynb)
+Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/11-almacen-vectorial.ipynb)
 
 ## Indexar fichas con metadatos
 

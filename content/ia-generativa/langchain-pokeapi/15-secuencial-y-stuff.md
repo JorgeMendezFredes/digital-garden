@@ -12,7 +12,7 @@ Una misión de la Pokédex necesita título y descripción. Podrías pedirle las
 
 Este capítulo prueba las dos formas. Ninguna es la correcta; cada una sirve para un tamaño de problema.
 
-Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. Sin clave, las respuestas son simuladas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/15-secuencial-y-stuff.ipynb)
+Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. Sin clave, las respuestas son simuladas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/15-secuencial-y-stuff.ipynb)
 
 ## Pasar un resultado a otro paso
 

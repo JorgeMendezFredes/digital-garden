@@ -12,7 +12,7 @@ Hasta acá cada pieza funcionó por separado: sabes descargar una ficha, cortarl
 
 El paso que une todo se llama **ingesta**. Es aburrido y es donde se decide la calidad de todo lo que viene después: si el texto entra mal, la búsqueda devuelve basura finamente indexada.
 
-Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/12-ingesta-semantica.ipynb)
+Instalación base. Para usar embeddings de un proveedor, configura su clave en el `.env` de la raíz. Sin clave, los vectores son simulados y el aviso lo dice. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/12-ingesta-semantica.ipynb)
 
 ## Generar dos documentos
 

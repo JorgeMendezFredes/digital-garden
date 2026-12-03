@@ -12,7 +12,7 @@ El capítulo anterior dejó dos piezas sobre la mesa: un buscador que devuelve f
 
 RAG —recuperación aumentada por generación— es la respuesta: **busca primero, responde después, con el texto encontrado a la vista**. El modelo deja de ser una enciclopedia y pasa a ser un redactor que trabaja sobre documentos que tú le entregas. Sin esto, tu Pokédex no podría hablar de datos que cambian, ni de un catálogo privado, ni citar de dónde salió nada.
 
-Instalación base. Configura el proveedor del chat y los embeddings en el `.env` de la raíz. Sin clave, la respuesta es simulada y empieza con `(demo)`. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/14-cadena-rag.ipynb)
+Instalación base. Configura el proveedor del chat y los embeddings en el `.env` de la raíz. Sin clave, la respuesta es simulada y empieza con `(demo)`. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/14-cadena-rag.ipynb)
 
 ## El operador que ya venías usando
 

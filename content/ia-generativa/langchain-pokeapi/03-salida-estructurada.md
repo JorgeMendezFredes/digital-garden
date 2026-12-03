@@ -12,7 +12,7 @@ En el chat, «Bulbasaur es de tipo planta y veneno» está perfecto. En la panta
 
 El capítulo anterior produjo una frase. Este produce un objeto.
 
-Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/03-salida-estructurada.ipynb)
+Instalación base. La clave para el modelo de chat se configura en el `.env` de la raíz. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/03-salida-estructurada.ipynb)
 
 ## El contrato
 

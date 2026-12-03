@@ -12,7 +12,7 @@ Hay una intuición cómoda: mientras más historial, mejor. Y funciona hasta que
 
 El laboratorio toma una conversación de ocho mensajes y la somete a cuatro políticas. La pregunta final es siempre la misma: «¿Cuál dije que era mi Pokémon favorito?». El dato está en el primer mensaje. Esa posición lo decide todo.
 
-Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/19-comparar-memorias.ipynb)
+Instalación base y una clave de API para el modelo de chat (OpenAI, DeepSeek u OpenRouter). Sin clave, el laboratorio corre en **modo demo**: las respuestas se arman con reglas y empiezan con `(demo)`. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/19-comparar-memorias.ipynb)
 
 ## Cuatro políticas, un dato
 

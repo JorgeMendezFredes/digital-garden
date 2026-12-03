@@ -1,5 +1,7 @@
 ---
-title: Preparar el laboratorio
+title: "00. Preparar el laboratorio"
+aliases:
+  - ./preparar-laboratorio
 description: Cómo ejecutar los notebooks de LangChain con PokéAPI.
 ---
 

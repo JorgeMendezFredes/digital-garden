@@ -12,7 +12,7 @@ Hasta ahora usamos un solo buscador y confiamos en el orden que devolvía. Este 
 
 La respuesta corta: depende de cómo se convierte el texto en números. Cambia la forma de contar y el ranking puede cambiar. Y no existe «el mejor» en abstracto: existe el que sirve para tu pregunta.
 
-Instalación base. Con la API de OpenAI se comparan dos de sus modelos de embeddings. Con cualquier otra configuración, se comparan dos formas de contar palabras. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/10-comparar-embeddings.ipynb)
+Instalación base. Con la API de OpenAI se comparan dos de sus modelos de embeddings. Con cualquier otra configuración, se comparan dos formas de contar palabras. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/10-comparar-embeddings.ipynb)
 
 ## El experimento
 

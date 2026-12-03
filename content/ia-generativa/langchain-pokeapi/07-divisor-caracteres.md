@@ -12,7 +12,7 @@ Un modelo no puede recibir «toda la Pokédex»: hay un límite de texto, y adem
 
 Ese corte parece un detalle técnico y no lo es. Si partes mal, el fragmento que recuperes después va a estar incompleto, y la respuesta saldrá mal aunque el modelo sea bueno. Este capítulo es sobre dónde cortar.
 
-Instalación base. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/07-divisor-caracteres.ipynb)
+Instalación base. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/07-divisor-caracteres.ipynb)
 
 ## La pregunta antes del código
 

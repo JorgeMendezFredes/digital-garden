@@ -12,7 +12,7 @@ Preguntas «¿de qué tipo es Squirtle?» y el modelo no contesta. Devuelve una 
 
 Desconcierta la primera vez, pero tiene sentido. El modelo no tiene red. Lo que tiene es un catálogo de herramientas, cada una con su nombre, su descripción y la forma de sus argumentos. Con eso decide cuál pedir. Ejecutarla es trabajo del código.
 
-Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [Preparar el laboratorio](preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/20-herramientas.ipynb)
+Instalación base y una clave de un proveedor (OpenAI, DeepSeek u OpenRouter); sin clave, el cuaderno corre en modo demo. La PokéAPI requiere conexión a internet. [00. Preparar el laboratorio](00-preparar-laboratorio.md) · [Ver notebook en GitHub](https://github.com/JorgeMendezFredes/pokedex-tutorial-langchain/blob/main/aprendizaje/laboratorio/20-herramientas.ipynb)
 
 ## Qué ve el modelo de una herramienta
 
